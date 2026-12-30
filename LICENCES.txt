@@ -1,0 +1,19 @@
+MeeFile utilise :
+- PDF.js, de Mozilla (Apache 2.0) : https://github.com/mozilla/pdf.js
+- pdf-lib et fontkit (MIT) : https://github.com/Hopding/pdf-lib
+- qpdf (Apache 2.0), version WebAssembly @jspawn/qpdf-wasm : https://github.com/qpdf/qpdf
+- Tesseract et tesseract.js (Apache 2.0), modèles français et anglais tessdata_best (Apache 2.0) : https://github.com/naptha/tesseract.js
+- libheif et libde265 (LGPL 3), version WebAssembly libheif-js : https://github.com/catdad-experiments/libheif-js
+  Le fichier moteur/heif/libheif-bundle.mjs peut être remplacé par ta propre version.
+- ONNX Runtime (MIT) : https://github.com/microsoft/onnxruntime
+- fflate (MIT), exifr (MIT), qrcode-generator (MIT), unbzip2-stream et tar-stream (MIT)
+- sherpa-onnx (Apache 2.0) : https://github.com/k2-fsa/sherpa-onnx
+- Parakeet TDT 0.6b v3, de NVIDIA (CC BY 4.0), converti pour sherpa-onnx : https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+- rnnoise-models (réduction du bruit) : https://github.com/GregorR/rnnoise-models
+- polices Sora et Unbounded (SIL Open Font License), Liberation Sans (SIL Open Font License)
+- FFmpeg (GPL 3) : voir LISEZ-MOI-ffmpeg.txt
+- Détourage (sujet.onnx) : modèle IS-Net « general use » de Xuebin Qin et al. (Apache 2.0) : https://github.com/xuebinqin/DIS
+- Electron et Chromium : voir LICENSE.electron.txt et LICENSES.chromium.html
+
+Texte de la licence Apache 2.0 : https://www.apache.org/licenses/LICENSE-2.0
+Texte de la licence MIT : https://opensource.org/license/mit
