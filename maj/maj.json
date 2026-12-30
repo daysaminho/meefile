@@ -1,0 +1,14 @@
+{
+ "type": "maj",
+ "app": "meefile",
+ "plateforme": "windows",
+ "version": "1.0.0",
+ "socle": "1.0.0",
+ "fichier": "meefile-1.0.0.gz",
+ "taille": 2609736,
+ "sha256": "42d576f9c133ae018fa06e527ee9cf9aacc633ab0c8e567074c8ed2f3b990054",
+ "nouveautes": [
+  "Première version de MeeFile"
+ ],
+ "signature": "ITie4JWJcT+wN3nUvEoj0lXFPxQqg2MU9757gXVbvcJRM0EkGIas72Nv6rvaxOtpC6zQvu9jRWWpS1oe5mytCA=="
+}
